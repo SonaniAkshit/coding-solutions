@@ -1,4 +1,4 @@
-# Print Function
+# designer-door-mat
 
 ![Difficulty](https://img.shields.io/badge/Difficulty-Medium-yellow)
 
@@ -57,14 +57,19 @@ Output the design pattern.
 **Language:** Python  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-13T11:02:41.193Z  
+**Submitted:** 2026-12-13T11:20:14.233Z  
 
 ```py
-if __name__ == '__main__':
-    n = int(input())
+
+N, M = map(int, input().split())
+
+for i in range(1, N, 2):
+    print((".|." * i).center(M, "-"))
     
-    for i in range(1,n+1):
-        print(i,end="")
+print("WELCOME".center(M, "-"))
+
+for i in range(N-2,0,-2):
+    print((".|." * i).center(M, "-"))
 
 ```
 
