@@ -1,4 +1,4 @@
-# Write a function
+# Print Function
 
 ![Difficulty](https://img.shields.io/badge/Difficulty-Medium-yellow)
 
@@ -38,21 +38,14 @@ Print the list of integers from $1$ through $n$ as a string, without spaces.
 **Language:** Python  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-13T10:58:05.128Z  
+**Submitted:** 2026-12-13T11:02:21.366Z  
 
 ```py
-def is_leap(year):
-    leap = False
+if __name__ == '__main__':
+    n = int(input())
     
-    # Write your logic here
-    if year % 400 == 0:
-        leap = True
-    elif year % 100 == 0:
-        leap = False
-    elif year % 4 == 0:
-        leap = True        
-    return leap
-
+    for i in range(1,n+1):
+        print(i,end="")
 
 ```
 
